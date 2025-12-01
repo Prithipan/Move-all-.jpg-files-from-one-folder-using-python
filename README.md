@@ -1,0 +1,1 @@
+# Move-all-.jpg-files-from-one-folder-using-python
